@@ -1,0 +1,266 @@
+{
+  "generated_at": "2025-11-29T13:29:11.155276",
+  "project": "variant-finance-data-project",
+  "datasets": [
+    {
+      "dataset_id": "Ad_spend_data",
+      "table_count": 9,
+      "view_count": 3,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "CWC",
+      "table_count": 5,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "Clicks_Data",
+      "table_count": 7,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "Facbook_ad_spend_data",
+      "table_count": 9,
+      "view_count": 4,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "Facebook_ad_click_data",
+      "table_count": 1,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "ICARUS_Multi",
+      "table_count": 13,
+      "view_count": 2,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "LMC",
+      "table_count": 37,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "Linkedin_ad_spend_data",
+      "table_count": 4,
+      "view_count": 1,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "MS_ad_spend_data",
+      "table_count": 30,
+      "view_count": 21,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "Quora_ad_spend_data",
+      "table_count": 52,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "R100",
+      "table_count": 26,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "Shared_JF_Data",
+      "table_count": 1,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "Shared_PD_Data",
+      "table_count": 1,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "Spend_Data_Snapshot",
+      "table_count": 58,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "Sticky_Data",
+      "table_count": 80,
+      "view_count": 37,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "Sticky_Data_Snapshots",
+      "table_count": 0,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "Sticky_Reports",
+      "table_count": 8,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "Tiktok_ad_spend_data",
+      "table_count": 16,
+      "view_count": 4,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "Utilities",
+      "table_count": 3,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "VPU",
+      "table_count": 11,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "VPU_Merged",
+      "table_count": 11,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "Verifications",
+      "table_count": 5,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "fivetran_metadata",
+      "table_count": 27,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "linkedin_ads",
+      "table_count": 34,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "linkedin_ads_linkedin_ads",
+      "table_count": 2,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "linkedin_ads_linkedin_ads_source",
+      "table_count": 5,
+      "view_count": 5,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "stickio_brainable",
+      "table_count": 5,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "stickio_contractsdotnetllc",
+      "table_count": 5,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "stickio_formsourcellc",
+      "table_count": 5,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "stickio_jobflowllc",
+      "table_count": 5,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "stickio_mindworksllc",
+      "table_count": 5,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "stickio_pdfdotnet",
+      "table_count": 5,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "stickyio",
+      "table_count": 1,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "variant_finance_data_project_Sticky_Data_TEST_1",
+      "table_count": 4,
+      "view_count": 1,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "vatiant_finance_Google_Query_Snapshots",
+      "table_count": 0,
+      "view_count": 0,
+      "procedure_count": 0,
+      "udf_count": 0
+    },
+    {
+      "dataset_id": "vatiant_finance_Google_Query_Test",
+      "table_count": 3,
+      "view_count": 3,
+      "procedure_count": 0,
+      "udf_count": 0
+    }
+  ],
+  "scheduled_queries_count": 135,
+  "total_stats": {
+    "datasets": 36,
+    "tables": 493,
+    "views": 81,
+    "procedures": 0,
+    "udfs": 0
+  }
+}
